@@ -675,3 +675,4 @@ footer{background:none;border-top:1px solid var(--line)}
 .grid>.card:first-child .img{aspect-ratio:16/10;min-height:0}
 .grid>.card:first-child .cbody{padding:24px 28px}
 @media (max-width:640px){.grid{gap:18px}.card .cbody{padding:14px 10px 8px}.grid>.card:first-child .cbody{padding:16px 10px 8px}}
+.next a{background:none!important;border:0!important;box-shadow:none!important;padding:0}
