@@ -664,3 +664,14 @@ footer{background:none;border-top:1px solid var(--line)}
 .hero.canvas h1{font-size:clamp(32px,3.6vw,50px);line-height:1.08;letter-spacing:-.035em;max-width:18ch}
 .hgrid .stats b{font-size:clamp(20px,1.9vw,26px);letter-spacing:-.02em;white-space:nowrap}
 @media (max-width:640px){.hgrid .stats b{font-size:19px;white-space:normal}}
+/* card spacing fix: number moved out of the image into the text */
+.grid{gap:24px}
+.card{padding:12px}
+.card .cbody{padding:16px 14px 10px}
+.card .cbody .no{position:static;display:inline-block;align-self:flex-start;background:none;-webkit-backdrop-filter:none;backdrop-filter:none;padding:0;border-radius:0;color:var(--acc);font-size:12px;font-weight:500;letter-spacing:.08em;margin-bottom:10px}
+.card h3{margin-top:0}
+.card .tags{margin:4px 0 18px}
+.grid>.card:first-child{gap:0}
+.grid>.card:first-child .img{aspect-ratio:16/10;min-height:0}
+.grid>.card:first-child .cbody{padding:24px 28px}
+@media (max-width:640px){.grid{gap:18px}.card .cbody{padding:14px 10px 8px}.grid>.card:first-child .cbody{padding:16px 10px 8px}}
